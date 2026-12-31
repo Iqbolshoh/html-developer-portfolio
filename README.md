@@ -64,13 +64,13 @@ Follow these simple steps to run the portfolio locally on your machine:
 Open your terminal and run:
 
 ```bash
-git clone https://github.com/Iqbolshoh/frontend-developer-portfolio.git
+git clone https://github.com/Iqbolshoh/html-developer-portfolio.git
 ```
 
 ### 2️⃣ Navigate to the Project Directory 📂
 
 ```bash
-cd frontend-developer-portfolio
+cd html-developer-portfolio
 ```
 
 ### 3️⃣ Run the Application 🚀
