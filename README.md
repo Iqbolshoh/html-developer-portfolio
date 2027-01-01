@@ -29,11 +29,11 @@ Plain **HTML + Tailwind CSS (CDN) + a few lines of JavaScript**. No build step, 
 - 🧑‍💻 **Hero section** with name, role, call-to-action buttons and a profile photo card.
 - 🙋 **About section**: a short bio with experience and project counters.
 - 🧰 **Tech stack grid** with [Devicon](https://devicon.dev) logos.
-- 💼 **Project cards** with tech tags.
+- 💼 **Real project cards** (ALGOR, Templates.uz, Café Freddo) with tech tags and links to the live sites.
 - 🛎 **Services section** (Standard Edition): what the developer offers.
-- ✉️ **Contact section** with email, location and a message form.
+- ✉️ **Contact form** that checks the name, email and message, then opens your email app with the message ready to send (no backend needed).
 - 🌗 **Dark / light theme toggle**. The v2 Edition follows the system theme on first visit and remembers your choice in `localStorage`.
-- 📱 **Responsive layout** with a hamburger menu on small screens.
+- 📱 **Responsive layout** with a hamburger menu on small screens; it closes when you pick a section.
 - 🧊 **Glassy sticky navbar** (backdrop blur); in v2 it gains a border and shadow once you scroll.
 - 🎞 **Subtle animations** in v2: fade-in hero, floating role badge, pulsing status dot.
 - 📅 **Auto-updated copyright year** in the footer.
@@ -59,6 +59,16 @@ Plain **HTML + Tailwind CSS (CDN) + a few lines of JavaScript**. No build step, 
 | Dark theme |
 | :---: |
 | ![v2 Edition, dark](./screenshots/v2-desktop-dark-1.webp) |
+
+### ✉️ Contact form
+
+| Standard: missing fields | Standard: message ready |
+| :---: | :---: |
+| ![Standard contact form error](./screenshots/index-contact-error.webp) | ![Standard contact form sent](./screenshots/index-contact-sent.webp) |
+
+| v2: invalid email | v2: message ready |
+| :---: | :---: |
+| ![v2 contact form error](./screenshots/v2-contact-error.webp) | ![v2 contact form sent](./screenshots/v2-contact-sent.webp) |
 
 ### 📱 Mobile (390 px)
 

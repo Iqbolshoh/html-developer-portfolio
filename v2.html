@@ -206,7 +206,7 @@
 
         <!-- Mobile Menu Panel -->
         <div id="mobile-menu"
-            class="hidden md:hidden glass-panel border-t border-slate-200 dark:border-dark-border absolute w-full left-0 top-full shadow-lg">
+            class="hidden md:hidden bg-white dark:bg-dark-bg border-t border-slate-200 dark:border-dark-border absolute w-full left-0 top-full shadow-lg">
             <div class="px-4 py-6 space-y-4 flex flex-col items-center">
                 <a href="#about"
                     class="text-base font-medium text-slate-700 dark:text-slate-300 w-full text-center py-2"
@@ -221,7 +221,7 @@
                     class="text-base font-medium text-slate-700 dark:text-slate-300 w-full text-center py-2"
                     onclick="toggleMobileMenu()">Contact</a>
                 <div class="pt-4 border-t border-slate-200 dark:border-dark-border w-full flex justify-center gap-6">
-                    <button onclick="toggleTheme(); toggleMobileMenu()"
+                    <button onclick="toggleTheme(); toggleMobileMenu()" aria-label="Toggle dark mode"
                         class="p-2 bg-slate-100 dark:bg-dark-card rounded-full">
                         <i class="fa-solid fa-circle-half-stroke text-slate-600 dark:text-slate-400"></i>
                     </button>
@@ -285,8 +285,7 @@
                         <!-- Main image container with glass effect -->
                         <div
                             class="absolute inset-8 rounded-full overflow-hidden border-4 border-white dark:border-dark-card shadow-2xl bg-slate-100 dark:bg-dark-border z-10">
-                            <img src="./images/profile.png" alt="Iqbolshoh Portrait" class="w-full h-full object-cover"
-                                onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?fit=crop&w=800&q=80'" />
+                            <img src="./images/profile.png" alt="Iqbolshoh Portrait" class="w-full h-full object-cover" />
                         </div>
 
                         <!-- Floating Badge -->
@@ -340,17 +339,16 @@
                 <div class="flex flex-col gap-6">
                     <div
                         class="glass-panel rounded-3xl p-8 flex-1 flex flex-col justify-center items-center text-center border border-slate-200 dark:border-dark-border hover:border-brand-500/30 transition-colors">
-                        <span class="text-5xl font-extrabold text-slate-900 dark:text-white mb-2">2<span
+                        <span class="text-5xl font-extrabold text-slate-900 dark:text-white mb-2">5<span
                                 class="text-brand-500">+</span></span>
                         <span class="text-sm font-medium text-slate-500 dark:text-slate-400">Years of
-                            Professional<br>Experience</span>
+                            Hands-on<br>Experience</span>
                     </div>
                     <div
                         class="glass-panel rounded-3xl p-8 flex-1 flex flex-col justify-center items-center text-center border border-slate-200 dark:border-dark-border hover:border-brand-500/30 transition-colors bg-slate-900 dark:bg-white">
-                        <span class="text-5xl font-extrabold text-white dark:text-slate-900 mb-2">30<span
+                        <span class="text-5xl font-extrabold text-white dark:text-slate-900 mb-2">50<span
                                 class="text-brand-500">+</span></span>
-                        <span class="text-sm font-medium text-slate-300 dark:text-slate-600">Projects
-                            Successfully<br>Delivered</span>
+                        <span class="text-sm font-medium text-slate-300 dark:text-slate-600">Projects<br>Completed</span>
                     </div>
                 </div>
             </div>
@@ -380,9 +378,8 @@
                 </div>
                 <div
                     class="glass-panel p-6 rounded-2xl flex flex-col items-center justify-center gap-3 border border-slate-200 dark:border-dark-border hover:scale-105 hover:shadow-lg transition-all duration-300 group">
-                    <i
-                        class="devicon-nextjs-plain text-slate-900 dark:text-white text-4xl group-hover:animate-bounce"></i>
-                    <span class="text-sm font-medium text-slate-700 dark:text-slate-300">Next.js</span>
+                    <i class="devicon-laravel-original colored text-4xl group-hover:animate-bounce"></i>
+                    <span class="text-sm font-medium text-slate-700 dark:text-slate-300">Laravel</span>
                 </div>
                 <div
                     class="glass-panel p-6 rounded-2xl flex flex-col items-center justify-center gap-3 border border-slate-200 dark:border-dark-border hover:scale-105 hover:shadow-lg transition-all duration-300 group">
@@ -411,8 +408,8 @@
                 </div>
                 <div
                     class="glass-panel p-6 rounded-2xl flex flex-col items-center justify-center gap-3 border border-slate-200 dark:border-dark-border hover:scale-105 hover:shadow-lg transition-all duration-300 group">
-                    <i class="devicon-redux-original colored text-4xl group-hover:animate-bounce"></i>
-                    <span class="text-sm font-medium text-slate-700 dark:text-slate-300">Redux</span>
+                    <i class="devicon-php-plain colored text-4xl group-hover:animate-bounce"></i>
+                    <span class="text-sm font-medium text-slate-700 dark:text-slate-300">PHP</span>
                 </div>
                 <div
                     class="glass-panel p-6 rounded-2xl flex flex-col items-center justify-center gap-3 border border-slate-200 dark:border-dark-border hover:scale-105 hover:shadow-lg transition-all duration-300 group">
@@ -427,8 +424,8 @@
                 <!-- Spanning placeholder for clean grid layout on large screens -->
                 <div
                     class="hidden lg:flex col-span-2 glass-panel p-6 rounded-2xl flex flex-col justify-center border border-slate-200 dark:border-dark-border bg-gradient-to-br from-brand-50 to-transparent dark:from-brand-900/10">
-                    <p class="text-sm font-medium text-slate-600 dark:text-slate-400">And constantly exploring modern
-                        tools like Vue, Svelte, and GraphQL.</p>
+                    <p class="text-sm font-medium text-slate-600 dark:text-slate-400">Backed by MySQL, REST APIs,
+                        Bootstrap and Sass.</p>
                 </div>
             </div>
         </div>
@@ -452,32 +449,35 @@
                         <div
                             class="absolute inset-0 bg-gradient-to-br from-brand-500/20 to-indigo-500/20 group-hover:scale-105 transition-transform duration-500">
                         </div>
-                        <i class="fa-solid fa-chart-line text-6xl text-brand-500/50"></i>
+                        <i class="fa-solid fa-code text-6xl text-brand-500/50"></i>
                     </div>
                     <div class="p-8">
                         <div class="flex justify-between items-start mb-4">
                             <h4
                                 class="text-2xl font-bold text-slate-900 dark:text-white group-hover:text-brand-500 transition-colors">
-                                Enterprise Analytics</h4>
-                            <a href="#"
+                                ALGOR — Online Judge</h4>
+                            <a href="https://algor.uz/" target="_blank" rel="noopener"
                                 class="text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors"
-                                aria-label="View Source">
-                                <i class="fa-brands fa-github text-xl"></i>
+                                aria-label="Open ALGOR">
+                                <i class="fa-solid fa-arrow-up-right-from-square text-xl"></i>
                             </a>
                         </div>
                         <p class="text-slate-600 dark:text-slate-400 mb-6 font-light leading-relaxed">
-                            A comprehensive dashboard for monitoring business metrics in real-time. Features complex
-                            data visualization, role-based access control, and seamless API integration.
+                            An online judge for students and olympiad contestants: write a solution in C++, Python or
+                            JavaScript and get a verdict on hidden tests within seconds, with topics, a leaderboard and
+                            profiles.
                         </p>
                         <div class="flex flex-wrap gap-2">
                             <span
-                                class="px-3 py-1 text-xs font-medium rounded-full bg-slate-100 dark:bg-dark-border text-slate-700 dark:text-slate-300">React</span>
+                                class="px-3 py-1 text-xs font-medium rounded-full bg-slate-100 dark:bg-dark-border text-slate-700 dark:text-slate-300">Laravel</span>
                             <span
-                                class="px-3 py-1 text-xs font-medium rounded-full bg-slate-100 dark:bg-dark-border text-slate-700 dark:text-slate-300">TypeScript</span>
+                                class="px-3 py-1 text-xs font-medium rounded-full bg-slate-100 dark:bg-dark-border text-slate-700 dark:text-slate-300">Judge0</span>
                             <span
-                                class="px-3 py-1 text-xs font-medium rounded-full bg-slate-100 dark:bg-dark-border text-slate-700 dark:text-slate-300">Recharts</span>
+                                class="px-3 py-1 text-xs font-medium rounded-full bg-slate-100 dark:bg-dark-border text-slate-700 dark:text-slate-300">CodeMirror</span>
                             <span
-                                class="px-3 py-1 text-xs font-medium rounded-full bg-slate-100 dark:bg-dark-border text-slate-700 dark:text-slate-300">Tailwind</span>
+                                class="px-3 py-1 text-xs font-medium rounded-full bg-slate-100 dark:bg-dark-border text-slate-700 dark:text-slate-300">Tailwind CSS</span>
+                            <span
+                                class="px-3 py-1 text-xs font-medium rounded-full bg-slate-100 dark:bg-dark-border text-slate-700 dark:text-slate-300">MySQL</span>
                         </div>
                     </div>
                 </div>
@@ -490,39 +490,34 @@
                         <div
                             class="absolute inset-0 bg-gradient-to-br from-emerald-500/20 to-teal-500/20 group-hover:scale-105 transition-transform duration-500">
                         </div>
-                        <i class="fa-solid fa-store text-6xl text-emerald-500/50"></i>
+                        <i class="fa-solid fa-table-cells-large text-6xl text-emerald-500/50"></i>
                     </div>
                     <div class="p-8">
                         <div class="flex justify-between items-start mb-4">
                             <h4
                                 class="text-2xl font-bold text-slate-900 dark:text-white group-hover:text-brand-500 transition-colors">
-                                Modern E-Commerce</h4>
+                                Templates.uz</h4>
                             <div class="flex gap-3">
-                                <a href="#"
+                                <a href="https://templates.uz/" target="_blank" rel="noopener"
                                     class="text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors"
-                                    aria-label="View Source">
-                                    <i class="fa-brands fa-github text-xl"></i>
-                                </a>
-                                <a href="#"
-                                    class="text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors"
-                                    aria-label="Live Demo">
+                                    aria-label="Open Templates.uz">
                                     <i class="fa-solid fa-arrow-up-right-from-square text-xl"></i>
                                 </a>
                             </div>
                         </div>
                         <p class="text-slate-600 dark:text-slate-400 mb-6 font-light leading-relaxed">
-                            High-performance storefront built with Next.js App Router. Implements server-side rendering
-                            for optimal SEO, Stripe for payments, and a global state cart.
+                            A SaaS platform to build professional websites using drag &amp; drop tools with Laravel
+                            backend and React frontend.
                         </p>
                         <div class="flex flex-wrap gap-2">
                             <span
-                                class="px-3 py-1 text-xs font-medium rounded-full bg-slate-100 dark:bg-dark-border text-slate-700 dark:text-slate-300">Next.js
-                                14</span>
+                                class="px-3 py-1 text-xs font-medium rounded-full bg-slate-100 dark:bg-dark-border text-slate-700 dark:text-slate-300">Laravel</span>
                             <span
-                                class="px-3 py-1 text-xs font-medium rounded-full bg-slate-100 dark:bg-dark-border text-slate-700 dark:text-slate-300">Stripe</span>
+                                class="px-3 py-1 text-xs font-medium rounded-full bg-slate-100 dark:bg-dark-border text-slate-700 dark:text-slate-300">React</span>
                             <span
-                                class="px-3 py-1 text-xs font-medium rounded-full bg-slate-100 dark:bg-dark-border text-slate-700 dark:text-slate-300">Framer
-                                Motion</span>
+                                class="px-3 py-1 text-xs font-medium rounded-full bg-slate-100 dark:bg-dark-border text-slate-700 dark:text-slate-300">Vite</span>
+                            <span
+                                class="px-3 py-1 text-xs font-medium rounded-full bg-slate-100 dark:bg-dark-border text-slate-700 dark:text-slate-300">MySQL</span>
                         </div>
                     </div>
                 </div>
@@ -574,19 +569,19 @@
                     </div>
 
                     <!-- Contact Form -->
-                    <form class="md:col-span-3 space-y-4">
+                    <form id="contact-form" class="md:col-span-3 space-y-4" novalidate>
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                             <div class="space-y-1">
                                 <label for="name"
                                     class="text-xs font-medium text-slate-500 dark:text-slate-400 ml-1">Name</label>
-                                <input type="text" id="name"
+                                <input type="text" id="name" name="name" required autocomplete="name"
                                     class="w-full px-4 py-3 bg-white dark:bg-dark-card border border-slate-200 dark:border-dark-border rounded-xl text-slate-900 dark:text-white outline-none focus:ring-2 focus:ring-brand-500 transition-all placeholder:text-slate-400 dark:placeholder:text-slate-600"
                                     placeholder="John Doe" />
                             </div>
                             <div class="space-y-1">
                                 <label for="email"
                                     class="text-xs font-medium text-slate-500 dark:text-slate-400 ml-1">Email</label>
-                                <input type="email" id="email"
+                                <input type="email" id="email" name="email" required autocomplete="email"
                                     class="w-full px-4 py-3 bg-white dark:bg-dark-card border border-slate-200 dark:border-dark-border rounded-xl text-slate-900 dark:text-white outline-none focus:ring-2 focus:ring-brand-500 transition-all placeholder:text-slate-400 dark:placeholder:text-slate-600"
                                     placeholder="john@example.com" />
                             </div>
@@ -594,11 +589,12 @@
                         <div class="space-y-1">
                             <label for="message"
                                 class="text-xs font-medium text-slate-500 dark:text-slate-400 ml-1">Message</label>
-                            <textarea id="message" rows="4"
+                            <textarea id="message" name="message" rows="4" required
                                 class="w-full px-4 py-3 bg-white dark:bg-dark-card border border-slate-200 dark:border-dark-border rounded-xl text-slate-900 dark:text-white outline-none focus:ring-2 focus:ring-brand-500 transition-all placeholder:text-slate-400 dark:placeholder:text-slate-600 resize-none"
                                 placeholder="How can I help you?"></textarea>
                         </div>
-                        <button type="button"
+                        <p id="contact-status" class="hidden text-sm font-medium" role="status" aria-live="polite"></p>
+                        <button type="submit"
                             class="w-full py-4 bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-bold rounded-xl hover:bg-slate-800 dark:hover:bg-slate-100 transition-all outline-none focus:ring-2 focus:ring-offset-2 focus:ring-slate-900 dark:focus:ring-white flex justify-center items-center gap-2">
                             Send Message <i class="fa-solid fa-paper-plane text-sm"></i>
                         </button>
@@ -624,8 +620,8 @@
                 <div class="flex gap-6 text-sm text-slate-600 dark:text-slate-400">
                     <a href="https://github.com/iqbolshoh" target="_blank" rel="noopener noreferrer"
                         class="hover:text-brand-600 dark:hover:text-white transition-colors">GitHub</a>
-                    <a href="#" class="hover:text-brand-600 dark:hover:text-white transition-colors">LinkedIn</a>
-                    <a href="#" class="hover:text-brand-600 dark:hover:text-white transition-colors">Telegram</a>
+                    <a href="https://linkedin.com/in/iqbolshoh" target="_blank" rel="noopener" class="hover:text-brand-600 dark:hover:text-white transition-colors">LinkedIn</a>
+                    <a href="https://t.me/+998997799333" target="_blank" rel="noopener" class="hover:text-brand-600 dark:hover:text-white transition-colors">Telegram</a>
                 </div>
             </div>
 
@@ -672,6 +668,34 @@
                 icon.classList.add('fa-xmark');
             }
         }
+
+        // Contact form: there is no backend, so open the visitor's email app with the message filled in
+        (function () {
+            const form = document.getElementById('contact-form');
+            if (!form) return;
+            const status = document.getElementById('contact-status');
+            const show = (text, ok) => {
+                status.textContent = text;
+                status.classList.remove('hidden', 'text-red-500', 'text-emerald-500');
+                status.classList.add(ok ? 'text-emerald-500' : 'text-red-500');
+            };
+            form.addEventListener('submit', (event) => {
+                event.preventDefault();
+                const name = form.elements.name.value.trim();
+                const email = form.elements.email.value.trim();
+                const message = form.elements.message.value.trim();
+                if (!name || !message || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                    show('Please enter your name, a valid email address and a message.', false);
+                    return;
+                }
+                const subject = 'Portfolio message from ' + name;
+                const body = message + '\n\n' + name + ' <' + email + '>';
+                window.location.href = 'mailto:iilhomjonov777@gmail.com?subject=' +
+                    encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+                show('Thanks, ' + name + '! Your email app is opening with the message ready to send.', true);
+                form.reset();
+            });
+        })();
 
         // Auto update copyright year
         document.getElementById('current-year').textContent = new Date().getFullYear();

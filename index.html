@@ -94,10 +94,9 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-16">
                 <div class="flex-shrink-0 flex items-center">
-                    <a href="#" class="flex items-center gap-2.5 group">
+                    <a href="#home" class="flex items-center gap-2.5 group">
                         <img src="./images/logo.png" alt="Iqbolshoh.dev Logo"
-                            class="h-10 w-10 rounded-xl object-contain transition-transform group-hover:scale-105"
-                            onerror="this.src='https://via.placeholder.com/40'" />
+                            class="h-10 w-10 rounded-xl object-contain transition-transform group-hover:scale-105" />
                         <span class="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">
                             Iqbolshoh<span class="text-primary">.dev</span>
                         </span>
@@ -131,7 +130,7 @@
                 </div>
 
                 <div class="md:hidden flex items-center gap-1">
-                    <button onclick="toggleDarkMode()"
+                    <button onclick="toggleDarkMode()" aria-label="Toggle dark mode"
                         class="p-2.5 rounded-full hover:bg-slate-200 dark:hover:bg-slate-800">
                         <!-- Moon icon shown in light mode, hidden in dark mode -->
                         <i
@@ -140,7 +139,7 @@
                         <i
                             class="fa-solid fa-sun w-5 h-5 hidden dark:flex text-yellow-400 text-lg items-center justify-center"></i>
                     </button>
-                    <button onclick="toggleMobileMenu()"
+                    <button onclick="toggleMobileMenu()" aria-label="Open menu"
                         class="p-2.5 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg">
                         <i class="fa-solid fa-bars text-xl"></i>
                     </button>
@@ -150,17 +149,17 @@
         <div id="mobile-menu"
             class="hidden md:hidden bg-white/95 dark:bg-slate-900/95 backdrop-blur-lg border-b border-slate-200 dark:border-slate-700">
             <div class="px-4 pt-2 pb-4 space-y-1">
-                <a href="#home"
+                <a onclick="toggleMobileMenu()" href="#home"
                     class="block px-4 py-2.5 rounded-lg font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Home</a>
-                <a href="#about"
+                <a onclick="toggleMobileMenu()" href="#about"
                     class="block px-4 py-2.5 rounded-lg font-medium hover:bg-slate-100 dark:hover:bg-slate-800">About</a>
-                <a href="#skills"
+                <a onclick="toggleMobileMenu()" href="#skills"
                     class="block px-4 py-2.5 rounded-lg font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Skills</a>
-                <a href="#projects"
+                <a onclick="toggleMobileMenu()" href="#projects"
                     class="block px-4 py-2.5 rounded-lg font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Projects</a>
-                <a href="#services"
+                <a onclick="toggleMobileMenu()" href="#services"
                     class="block px-4 py-2.5 rounded-lg font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Services</a>
-                <a href="#contact"
+                <a onclick="toggleMobileMenu()" href="#contact"
                     class="block px-4 py-2.5 rounded-lg font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Contact</a>
             </div>
         </div>
@@ -194,20 +193,20 @@
                             class="px-6 py-3.5 bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-semibold rounded-xl shadow-lg shadow-slate-900/20 hover:shadow-xl transition-all transform hover:-translate-y-0.5">
                             View Projects
                         </a>
-                        <a href="#"
+                        <a href="#contact"
                             class="px-6 py-3.5 border-2 border-slate-300 dark:border-slate-600 text-slate-800 dark:text-slate-200 font-semibold rounded-xl hover:border-slate-900 dark:hover:border-white transition-all">
-                            Download CV
+                            Contact Me
                         </a>
                     </div>
                     <div class="flex items-center space-x-5 pt-6">
-                        <a href="#" class="text-slate-500 hover:text-slate-900 dark:hover:text-white transition-colors"
+                        <a href="https://github.com/iqbolshoh" target="_blank" rel="noopener" class="text-slate-500 hover:text-slate-900 dark:hover:text-white transition-colors"
                             aria-label="GitHub">
                             <i class="fa-brands fa-github text-2xl"></i>
                         </a>
-                        <a href="#" class="text-slate-500 hover:text-blue-500 transition-colors" aria-label="Telegram">
+                        <a href="https://t.me/+998997799333" target="_blank" rel="noopener" class="text-slate-500 hover:text-blue-500 transition-colors" aria-label="Telegram">
                             <i class="fa-brands fa-telegram text-2xl"></i>
                         </a>
-                        <a href="#" class="text-slate-500 hover:text-blue-700 transition-colors" aria-label="LinkedIn">
+                        <a href="https://linkedin.com/in/iqbolshoh" target="_blank" rel="noopener" class="text-slate-500 hover:text-blue-700 transition-colors" aria-label="LinkedIn">
                             <i class="fa-brands fa-linkedin text-2xl"></i>
                         </a>
                     </div>
@@ -216,16 +215,15 @@
                     <div
                         class="relative w-72 h-72 md:w-80 md:h-80 lg:w-96 lg:h-96 rounded-3xl overflow-hidden border-2 border-white/40 dark:border-slate-700 shadow-2xl hero-glow rotate-2 hover:rotate-0 transition-transform duration-500">
                         <img src="./images/profile.png" alt="Iqbolshoh portrait"
-                            class="w-full h-full object-cover bg-slate-200 dark:bg-slate-700"
-                            onerror="this.src='https://via.placeholder.com/400'" />
+                            class="w-full h-full object-cover bg-slate-200 dark:bg-slate-700" />
                     </div>
                     <div
                         class="absolute -bottom-5 -left-5 md:left-8 bg-white dark:bg-slate-800 p-4 rounded-2xl shadow-soft border border-slate-100 dark:border-slate-700 backdrop-blur-md">
                         <div class="flex items-center space-x-3">
                             <i class="fa-solid fa-bolt text-yellow-400 text-2xl"></i>
                             <div>
-                                <p class="text-xs text-slate-500 dark:text-slate-400 font-medium">4+ years exp.</p>
-                                <p class="text-slate-900 dark:text-white font-bold">React Specialist</p>
+                                <p class="text-xs text-slate-500 dark:text-slate-400 font-medium">5+ years exp.</p>
+                                <p class="text-slate-900 dark:text-white font-bold">Laravel &amp; React</p>
                             </div>
                         </div>
                     </div>
@@ -248,27 +246,27 @@
                     <div
                         class="w-full max-w-md aspect-square rounded-3xl bg-gradient-to-br from-blue-100 to-indigo-100 dark:from-slate-700 dark:to-slate-800 p-2 shadow-xl">
                         <img src="./images/profile.png" alt="About Iqbolshoh"
-                            class="w-full h-full object-cover rounded-2xl"
-                            onerror="this.src='https://via.placeholder.com/400'" />
+                            class="w-full h-full object-cover rounded-2xl" />
                     </div>
                 </div>
                 <div class="space-y-5">
                     <h3 class="text-2xl font-semibold text-slate-900 dark:text-white">Turning vision into reality</h3>
                     <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
-                        I'm Iqbolshoh, a frontend developer with deep expertise in React ecosystem and modern CSS. I
-                        build products that are not only visually stunning but also performant and maintainable.
+                        I'm Iqbolshoh, a developer from Samarkand with five or more years of hands-on programming
+                        experience. I build fast, responsive interfaces with HTML, Tailwind CSS and React, backed by
+                        Laravel.
                     </p>
                     <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
-                        Collaborated with startups to deliver seamless user interfaces, design systems, and interactive
-                        dashboards.
+                        I have completed 50+ projects, from online judges to Telegram ordering systems, and mentored
+                        160+ students along the way.
                     </p>
                     <div class="grid grid-cols-2 gap-6 pt-4">
                         <div class="bg-slate-50 dark:bg-slate-900 p-4 rounded-xl">
-                            <span class="text-3xl font-bold text-primary">4+</span>
+                            <span class="text-3xl font-bold text-primary">5+</span>
                             <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Years Experience</p>
                         </div>
                         <div class="bg-slate-50 dark:bg-slate-900 p-4 rounded-xl">
-                            <span class="text-3xl font-bold text-primary">30+</span>
+                            <span class="text-3xl font-bold text-primary">50+</span>
                             <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Projects Completed</p>
                         </div>
                     </div>
@@ -310,8 +308,8 @@
                 </div>
                 <div
                     class="p-6 bg-white dark:bg-slate-800 rounded-2xl shadow-soft border border-transparent hover:border-blue-200 dark:hover:border-blue-500/30 transition-all">
-                    <i class="devicon-nextjs-plain text-slate-900 dark:text-white text-5xl"></i>
-                    <h3 class="font-semibold mt-3 text-slate-800 dark:text-white">Next.js</h3>
+                    <i class="devicon-laravel-original colored text-5xl"></i>
+                    <h3 class="font-semibold mt-3 text-slate-800 dark:text-white">Laravel</h3>
                 </div>
                 <div
                     class="p-6 bg-white dark:bg-slate-800 rounded-2xl shadow-soft border border-transparent hover:border-blue-200 dark:hover:border-blue-500/30 transition-all">
@@ -345,17 +343,20 @@
                     <div
                         class="h-48 bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center text-white">
                         <i
-                            class="fa-solid fa-chart-column text-6xl transform group-hover:scale-110 transition-transform"></i>
+                            class="fa-solid fa-code text-6xl transform group-hover:scale-110 transition-transform"></i>
                     </div>
                     <div class="p-6">
-                        <h3 class="font-bold text-xl mb-2 text-slate-900 dark:text-white">Admin Dashboard</h3>
-                        <p class="text-slate-600 dark:text-slate-400 text-sm">React, Tailwind, Recharts. Analytics
-                            panel.</p>
-                        <div class="flex gap-2 mt-4">
+                        <h3 class="font-bold text-xl mb-2 text-slate-900 dark:text-white"><a href="https://algor.uz/" target="_blank" rel="noopener" class="hover:text-primary transition-colors">ALGOR — Online Judge <i class="fa-solid fa-arrow-up-right-from-square text-sm align-middle opacity-60"></i></a></h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm">An online judge for students and olympiad contestants: write a solution in C++, Python or JavaScript and get a verdict on hidden tests within seconds.</p>
+                        <div class="flex flex-wrap gap-2 mt-4">
                             <span
-                                class="text-xs bg-blue-100 dark:bg-blue-900/50 text-blue-700 dark:text-blue-300 px-3 py-1 rounded-full">React</span>
+                                class="text-xs bg-blue-100 dark:bg-blue-900/50 text-blue-700 dark:text-blue-300 px-3 py-1 rounded-full">Laravel</span>
                             <span
-                                class="text-xs bg-blue-100 dark:bg-blue-900/50 text-blue-700 dark:text-blue-300 px-3 py-1 rounded-full">Tailwind</span>
+                                class="text-xs bg-blue-100 dark:bg-blue-900/50 text-blue-700 dark:text-blue-300 px-3 py-1 rounded-full">Judge0</span>
+                            <span
+                                class="text-xs bg-blue-100 dark:bg-blue-900/50 text-blue-700 dark:text-blue-300 px-3 py-1 rounded-full">Tailwind CSS</span>
+                            <span
+                                class="text-xs bg-blue-100 dark:bg-blue-900/50 text-blue-700 dark:text-blue-300 px-3 py-1 rounded-full">MySQL</span>
                         </div>
                     </div>
                 </div>
@@ -364,16 +365,20 @@
                     <div
                         class="h-48 bg-gradient-to-br from-purple-500 to-pink-500 flex items-center justify-center text-white">
                         <i
-                            class="fa-solid fa-cart-shopping text-6xl transform group-hover:scale-110 transition-transform"></i>
+                            class="fa-solid fa-table-cells-large text-6xl transform group-hover:scale-110 transition-transform"></i>
                     </div>
                     <div class="p-6">
-                        <h3 class="font-bold text-xl mb-2 text-slate-900 dark:text-white">E-Commerce Store</h3>
-                        <p class="text-slate-600 dark:text-slate-400 text-sm">Next.js, Stripe, modern checkout flow.</p>
-                        <div class="flex gap-2 mt-4">
+                        <h3 class="font-bold text-xl mb-2 text-slate-900 dark:text-white"><a href="https://templates.uz/" target="_blank" rel="noopener" class="hover:text-primary transition-colors">Templates.uz <i class="fa-solid fa-arrow-up-right-from-square text-sm align-middle opacity-60"></i></a></h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm">A SaaS platform to build professional websites using drag &amp; drop tools with Laravel backend and React frontend.</p>
+                        <div class="flex flex-wrap gap-2 mt-4">
                             <span
-                                class="text-xs bg-purple-100 dark:bg-purple-900/40 text-purple-700 dark:text-purple-300 px-3 py-1 rounded-full">Next.js</span>
+                                class="text-xs bg-purple-100 dark:bg-purple-900/40 text-purple-700 dark:text-purple-300 px-3 py-1 rounded-full">Laravel</span>
                             <span
-                                class="text-xs bg-purple-100 dark:bg-purple-900/40 text-purple-700 dark:text-purple-300 px-3 py-1 rounded-full">Stripe</span>
+                                class="text-xs bg-purple-100 dark:bg-purple-900/40 text-purple-700 dark:text-purple-300 px-3 py-1 rounded-full">React</span>
+                            <span
+                                class="text-xs bg-purple-100 dark:bg-purple-900/40 text-purple-700 dark:text-purple-300 px-3 py-1 rounded-full">Vite</span>
+                            <span
+                                class="text-xs bg-purple-100 dark:bg-purple-900/40 text-purple-700 dark:text-purple-300 px-3 py-1 rounded-full">MySQL</span>
                         </div>
                     </div>
                 </div>
@@ -382,17 +387,18 @@
                     <div
                         class="h-48 bg-gradient-to-br from-emerald-500 to-teal-500 flex items-center justify-center text-white">
                         <i
-                            class="fa-solid fa-mobile-screen text-6xl transform group-hover:scale-110 transition-transform"></i>
+                            class="fa-solid fa-mug-hot text-6xl transform group-hover:scale-110 transition-transform"></i>
                     </div>
                     <div class="p-6">
-                        <h3 class="font-bold text-xl mb-2 text-slate-900 dark:text-white">Social Media App</h3>
-                        <p class="text-slate-600 dark:text-slate-400 text-sm">Real-time chat, profiles, mobile-first.
-                        </p>
-                        <div class="flex gap-2 mt-4">
+                        <h3 class="font-bold text-xl mb-2 text-slate-900 dark:text-white"><a href="https://cafe.vexa.uz/" target="_blank" rel="noopener" class="hover:text-primary transition-colors">Café Freddo — Telegram Ordering <i class="fa-solid fa-arrow-up-right-from-square text-sm align-middle opacity-60"></i></a></h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm">Telegram food ordering for a café: a Mini App menu and cart, distance-based delivery pricing and kitchen tickets printed automatically.</p>
+                        <div class="flex flex-wrap gap-2 mt-4">
                             <span
-                                class="text-xs bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300 px-3 py-1 rounded-full">Firebase</span>
+                                class="text-xs bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300 px-3 py-1 rounded-full">Laravel</span>
                             <span
-                                class="text-xs bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300 px-3 py-1 rounded-full">React</span>
+                                class="text-xs bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300 px-3 py-1 rounded-full">Telegram Mini App</span>
+                            <span
+                                class="text-xs bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300 px-3 py-1 rounded-full">Alpine.js</span>
                         </div>
                     </div>
                 </div>
@@ -453,14 +459,15 @@
                         <span>GitHub: iqbolshoh</span>
                     </div>
                 </div>
-                <form class="space-y-5">
-                    <input type="text" placeholder="Your Name"
+                <form id="contact-form" class="space-y-5" novalidate>
+                    <input type="text" name="name" required autocomplete="name" aria-label="Your name" placeholder="Your Name"
                         class="w-full p-3.5 rounded-xl border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 focus:ring-2 focus:ring-blue-500 outline-none transition" />
-                    <input type="email" placeholder="Email address"
+                    <input type="email" name="email" required autocomplete="email" aria-label="Email address" placeholder="Email address"
                         class="w-full p-3.5 rounded-xl border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 focus:ring-2 focus:ring-blue-500 outline-none transition" />
-                    <textarea rows="4" placeholder="Tell me about your project"
+                    <textarea name="message" rows="4" required aria-label="Message" placeholder="Tell me about your project"
                         class="w-full p-3.5 rounded-xl border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 focus:ring-2 focus:ring-blue-500 outline-none transition"></textarea>
-                    <button type="button"
+                    <p id="contact-status" class="hidden text-sm font-medium" role="status" aria-live="polite"></p>
+                    <button type="submit"
                         class="w-full py-3.5 bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-semibold rounded-xl hover:bg-slate-800 dark:hover:bg-gray-100 transition shadow-md">
                         Send Message
                     </button>
@@ -473,10 +480,9 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="py-16 grid grid-cols-1 md:grid-cols-12 gap-10">
                 <div class="md:col-span-5 space-y-5">
-                    <a href="#" class="flex items-center gap-2.5 group">
+                    <a href="#home" class="flex items-center gap-2.5 group">
                         <img src="./images/logo.png" alt="Iqbolshoh.dev Logo"
-                            class="h-10 w-10 rounded-xl object-contain transition-transform group-hover:scale-105"
-                            onerror="this.src='https://via.placeholder.com/40'" />
+                            class="h-10 w-10 rounded-xl object-contain transition-transform group-hover:scale-105" />
                         <span class="text-2xl font-bold tracking-tight text-white">
                             Iqbolshoh<span class="text-blue-400">.dev</span>
                         </span>
@@ -486,17 +492,17 @@
                         user-friendly digital solutions.
                     </p>
                     <div class="flex items-center space-x-4 pt-2">
-                        <a href="#"
+                        <a href="https://github.com/iqbolshoh" target="_blank" rel="noopener"
                             class="flex items-center justify-center h-10 w-10 bg-slate-800 rounded-lg hover:bg-slate-700 hover:text-white transition-all"
                             aria-label="GitHub">
                             <i class="fa-brands fa-github text-xl"></i>
                         </a>
-                        <a href="#"
+                        <a href="https://t.me/+998997799333" target="_blank" rel="noopener"
                             class="flex items-center justify-center h-10 w-10 bg-slate-800 rounded-lg hover:bg-slate-700 hover:text-blue-400 transition-all"
                             aria-label="Telegram">
                             <i class="fa-brands fa-telegram text-xl"></i>
                         </a>
-                        <a href="#"
+                        <a href="https://linkedin.com/in/iqbolshoh" target="_blank" rel="noopener"
                             class="flex items-center justify-center h-10 w-10 bg-slate-800 rounded-lg hover:bg-slate-700 hover:text-blue-500 transition-all"
                             aria-label="LinkedIn">
                             <i class="fa-brands fa-linkedin-in text-xl"></i>
@@ -572,6 +578,34 @@
         function toggleMobileMenu() {
             document.getElementById('mobile-menu').classList.toggle('hidden');
         }
+
+        // Contact form: there is no backend, so open the visitor's email app with the message filled in
+        (function () {
+            const form = document.getElementById('contact-form');
+            if (!form) return;
+            const status = document.getElementById('contact-status');
+            const show = (text, ok) => {
+                status.textContent = text;
+                status.classList.remove('hidden', 'text-red-500', 'text-emerald-500');
+                status.classList.add(ok ? 'text-emerald-500' : 'text-red-500');
+            };
+            form.addEventListener('submit', (event) => {
+                event.preventDefault();
+                const name = form.elements.name.value.trim();
+                const email = form.elements.email.value.trim();
+                const message = form.elements.message.value.trim();
+                if (!name || !message || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                    show('Please enter your name, a valid email address and a message.', false);
+                    return;
+                }
+                const subject = 'Portfolio message from ' + name;
+                const body = message + '\n\n' + name + ' <' + email + '>';
+                window.location.href = 'mailto:iilhomjonov777@gmail.com?subject=' +
+                    encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+                show('Thanks, ' + name + '! Your email app is opening with the message ready to send.', true);
+                form.reset();
+            });
+        })();
 
         // Set current year automatically
         document.getElementById('current-year').textContent = new Date().getFullYear();
