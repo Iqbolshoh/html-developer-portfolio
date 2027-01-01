@@ -1,161 +1,155 @@
-# 🌟 Frontend Developer Portfolio
+# 🌟 HTML Developer Portfolio
 
-Welcome to my personal **Frontend Developer Portfolio** — a modern, responsive, and interactive web experience crafted to showcase my skills, projects, and passion for frontend development.
+A personal developer portfolio for **Iqbolshoh Ilhomjonov**, built as two single-page designs: a classic **Standard Edition** (`index.html`) and a minimal **v2 Edition** (`v2.html`). 💼 Each page walks a visitor through the hero, about, tech stack, projects and contact sections.
 
-This portfolio combines clean design, smooth animations, and modern UI trends to create a professional and visually engaging experience for visitors.
+Plain **HTML + Tailwind CSS (CDN) + a few lines of JavaScript**. No build step, no dependencies to install. ⚡
 
----
+<p align="left">
+  <img src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/JavaScript-%23F7DF1C.svg?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Font_Awesome-%23528DD7.svg?style=for-the-badge&logo=fontawesome&logoColor=white" alt="Font Awesome">
+  <img src="https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge" alt="MIT License">
+</p>
+
+## 📚 Table of Contents
+
+- [✨ Features](#-features)
+- [📸 Screenshots](#-screenshots)
+- [🧭 The Two Editions](#-the-two-editions)
+- [🚀 Getting Started](#-getting-started)
+- [🗂 Structure](#-structure)
+- [🛠 Tech Stack](#-tech-stack)
+- [🤝 Contributing](#-contributing)
+- [📄 License](#-license)
+- [📬 Connect with Me](#-connect-with-me)
 
 ## ✨ Features
 
-### 🎨 Modern & Elegant UI/UX
+- 🧑‍💻 **Hero section** with name, role, call-to-action buttons and a profile photo card.
+- 🙋 **About section**: a short bio with experience and project counters.
+- 🧰 **Tech stack grid** with [Devicon](https://devicon.dev) logos.
+- 💼 **Project cards** with tech tags.
+- 🛎 **Services section** (Standard Edition): what the developer offers.
+- ✉️ **Contact section** with email, location and a message form.
+- 🌗 **Dark / light theme toggle**. The v2 Edition follows the system theme on first visit and remembers your choice in `localStorage`.
+- 📱 **Responsive layout** with a hamburger menu on small screens.
+- 🧊 **Glassy sticky navbar** (backdrop blur); in v2 it gains a border and shadow once you scroll.
+- 🎞 **Subtle animations** in v2: fade-in hero, floating role badge, pulsing status dot.
+- 📅 **Auto-updated copyright year** in the footer.
 
-* Designed with modern trends like **Glassmorphism** and **Bento Grid Layouts**
-* Clean typography, balanced spacing, and premium visual aesthetics
-* Interactive hover effects and polished micro-animations
+## 📸 Screenshots
 
-### ⚡ Smooth Animations & Interactions
+### 📌 Standard Edition (`index.html`)
 
-* Beautiful scroll-based animations
-* Smooth transitions and engaging UI effects
-* Enhanced user experience with dynamic visual feedback
+| Dark theme (default), top | Dark theme, bottom |
+| :---: | :---: |
+| ![Standard Edition, dark, top](./screenshots/index-desktop-dark-1.webp) | ![Standard Edition, dark, bottom](./screenshots/index-desktop-dark-2.webp) |
 
-### 🌗 Dark & Light Mode
+| Light theme |
+| :---: |
+| ![Standard Edition, light](./screenshots/index-desktop-light-1.webp) |
 
-* Instantly switch between dark and light themes
-* Automatically adapts to the user's system preferences
-* Carefully selected color palettes for both modes
+### 🚀 v2 Edition (`v2.html`)
 
-### 📱 Fully Responsive Design
+| Light theme, top | Light theme, bottom |
+| :---: | :---: |
+| ![v2 Edition, light, top](./screenshots/v2-desktop-light-1.webp) | ![v2 Edition, light, bottom](./screenshots/v2-desktop-light-2.webp) |
 
-* Optimized for mobile, tablet, laptop, and desktop devices
-* Mobile-first approach for better accessibility and usability
-* Consistent experience across all screen sizes
+| Dark theme |
+| :---: |
+| ![v2 Edition, dark](./screenshots/v2-desktop-dark-1.webp) |
 
-### 🚀 Performance Focused
+### 📱 Mobile (390 px)
 
-* Lightweight and optimized frontend structure
-* Fast loading speed and smooth navigation
-* Clean and maintainable codebase
+| Standard, dark | Standard, menu open | v2, light | v2, menu open |
+| :---: | :---: | :---: | :---: |
+| <img src="./screenshots/index-mobile-dark-1.webp" alt="Standard Edition on mobile" width="200"> | <img src="./screenshots/index-mobile-menu.webp" alt="Standard Edition mobile menu" width="200"> | <img src="./screenshots/v2-mobile-light-1.webp" alt="v2 Edition on mobile" width="200"> | <img src="./screenshots/v2-mobile-menu.webp" alt="v2 Edition mobile menu" width="200"> |
 
----
+## 🧭 The Two Editions
 
-## 🖼️ Design Variations & Previews
+| | 📌 Standard (`index.html`) | 🚀 v2 (`v2.html`) |
+| --- | --- | --- |
+| Look | Soft shadows, gradient name, colourful project cards | Minimal, grid background, bento about block |
+| Default theme | Dark | Follows the system (`prefers-color-scheme`) |
+| Theme memory | No | Yes (`localStorage.theme`) |
+| Sections | Home · About · Skills · Projects · Services · Contact | About · Expertise · Work · Contact |
+| Footer | Brand, quick links, contact details | Brand and social links |
 
-This repository includes two distinct variations of the portfolio. Choose the one that best fits your style!
+## 🚀 Getting Started
 
-### 📌 Version 1: Standard Edition (`index.html`)
-A clean, professional layout featuring soft shadow effects, a minimalist structure, and a fixed backdrop-blur navigation bar.
-
-![Index Version Preview](./images/index.png)
-
-### 🚀 Version 2: Premium Edition (`v2.html`)
-An advanced, visually rich version featuring ambient glow effects, floating elements, interactive glassmorphism panels, and highly dynamic animations.
-
-![V2 Version Preview](./images/v2.png)
-
----
-
-## ⚙️ Quick Start & Installation 🛠️
-
-Follow these simple steps to run the portfolio locally on your machine:
-
-### 1️⃣ Clone the Repository 📥
-Open your terminal and run:
+### 1️⃣ Clone the repository
 
 ```bash
 git clone https://github.com/Iqbolshoh/html-developer-portfolio.git
-```
-
-### 2️⃣ Navigate to the Project Directory 📂
-
-```bash
 cd html-developer-portfolio
 ```
 
-### 3️⃣ Run the Application 🚀
+### 2️⃣ Run it
 
-- Simply open the `index.html` or `v2.html` file in your favorite web browser.
-- Alternatively, use an extension like **Live Server** in VS Code for a better, live-reloading development experience.
+Open `index.html` or `v2.html` in a browser. It works straight from disk.
 
----
+Or serve the folder with any static web server:
 
-## 🖥 Technologies Used
+```bash
+python3 -m http.server 8000
+# then open http://localhost:8000/ or http://localhost:8000/v2.html
+```
 
-![HTML](https://img.shields.io/badge/HTML-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![TawindCSS](https://img.shields.io/badge/TailwindCSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1C.svg?style=for-the-badge&logo=javascript&logoColor=black)
+🌐 Tailwind CSS, Font Awesome, Devicon and the Inter font load from CDNs, so the first load needs an internet connection.
 
-## 📜 License
+## 🗂 Structure
 
-This project is open-source and available under the **MIT License**.
+```
+html-developer-portfolio/
+├── index.html        # Standard Edition (Tailwind config, markup and script in one file)
+├── v2.html           # v2 Edition
+├── favicon.ico
+├── images/
+│   ├── logo.png      # Navbar and footer logo
+│   └── profile.png   # Profile photo
+├── screenshots/      # Pictures used in this README
+├── LICENSE
+└── README.md
+```
+
+## 🛠 Tech Stack
+
+- 🧱 **HTML5**: semantic sections, one file per edition.
+- 🎨 **Tailwind CSS** (Play CDN) with a small inline `tailwind.config` and `darkMode: 'class'`.
+- ⚙️ **Vanilla JavaScript**: theme toggle, mobile menu, footer year, navbar scroll state.
+- 🔣 **Font Awesome 6** and **Devicon** icons, **Inter** font from Google Fonts.
 
 ## 🤝 Contributing
 
-🎯 Contributions are welcome! If you have suggestions or want to enhance the project, feel free to fork the repository and submit a pull request.
+Contributions are welcome! 💡 A few ideas:
+
+- 🏗 swap the Tailwind Play CDN for a built, purged stylesheet;
+- 🖼 add real project screenshots to the project cards;
+- 🌍 add an Uzbek / Russian version of the page.
+
+1. Fork the repository.
+2. Create a branch: `git checkout -b feature/my-idea`.
+3. Commit, push and open a pull request.
+
+## 📄 License
+
+[MIT](LICENSE) © 2026 Iqbolshoh Ilhomjonov.
 
 ## 📬 Connect with Me
 
-💬 I love meeting new people and discussing tech, business, and creative ideas. Let’s connect! You can reach me on these platforms:
+💬 I love meeting new people and discussing tech, business, and creative ideas. Let's connect! You can reach me on these platforms:
 
 <div align="center">
-  <table>
-    <tr>
-      <td>
-        <a href="https://iqbolshoh.uz" target="_blank">
-          <img src="https://img.icons8.com/color/48/domain.png" 
-               height="40" width="40" alt="Website" title="Website" />
-        </a>
-      </td>
-      <td>
-        <a href="mailto:iilhomjonov777@gmail.com" target="_blank">
-          <img src="https://github.com/gayanvoice/github-active-users-monitor/blob/master/public/images/icons/gmail.svg"
-               height="40" width="40" alt="Email" title="Email" />
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/iqbolshoh" target="_blank">
-          <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg"
-               height="40" width="40" alt="GitHub" title="GitHub" />
-        </a>
-      </td>
-      <td>
-        <a href="https://www.linkedin.com/in/iqbolshoh/" target="_blank">
-          <img src="https://github.com/gayanvoice/github-active-users-monitor/blob/master/public/images/icons/linkedin.svg"
-               height="40" width="40" alt="LinkedIn" title="LinkedIn" />
-        </a>
-      </td>
-      <td>
-        <a href="https://t.me/iqbolshoh_777" target="_blank">
-          <img src="https://github.com/gayanvoice/github-active-users-monitor/blob/master/public/images/icons/telegram.svg"
-               height="40" width="40" alt="Telegram" title="Telegram" />
-        </a>
-      </td>
-      <td>
-        <a href="https://wa.me/998997799333" target="_blank">
-          <img src="https://github.com/gayanvoice/github-active-users-monitor/blob/master/public/images/icons/whatsapp.svg"
-               height="40" width="40" alt="WhatsApp" title="WhatsApp" />
-        </a>
-      </td>
-      <td>
-        <a href="https://instagram.com/iqbolshoh_777" target="_blank">
-          <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg"
-               height="40" width="40" alt="Instagram" title="Instagram" />
-        </a>
-      </td>
-      <td>
-        <a href="https://x.com/iqbolshoh_777" target="_blank">
-          <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"
-               height="40" width="40" alt="X" title="X (Twitter)" />
-        </a>
-      </td>
-      <td>
-        <a href="https://www.youtube.com/@Iqbolshoh_777" target="_blank">
-          <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg"
-               height="40" width="40" alt="YouTube" title="YouTube" />
-        </a>
-      </td>
-    </tr>
-  </table>
+
+[![Website](https://img.shields.io/badge/Website-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://iqbolshoh.uz)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iilhomjonov777@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iqbolshoh)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/iqbolshoh)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+998997799333)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/998997799333)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/iqbolshoh.dev)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/iqbolshoh_dev)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@iqbolshoh_dev)
+
 </div>
